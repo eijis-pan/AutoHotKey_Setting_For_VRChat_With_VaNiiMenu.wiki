@@ -1,0 +1,1 @@
+Welcome to the AutoHotKey_Setting_For_VRChat_With_VaNiiMenu wiki!
